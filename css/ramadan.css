@@ -1,0 +1,447 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Cairo', sans-serif;
+    background: #1a1a1a;
+    color: #ffffff;
+}
+
+.header {
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(135deg, #1e1e1e, #2d3436);
+    position: fixed;
+    top: 0;
+    right: 0;
+    border-radius: 0 0 25px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+    z-index: 1000;
+    direction: rtl;
+}
+.icon-head {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+.nav-links {
+    margin: 2px 0 0 10px;
+    display: flex;
+    gap: 2rem;
+    border-radius: 10px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    border: 1px solid transparent;
+}
+
+.nav-links a:hover {
+    color: #4ecca3;
+    border: 1px solid #4ecca3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px #4CAF50;
+}
+
+.scholars-sidebar {
+    position: fixed;
+    right: 0;
+    top: 80px;
+    height: calc(100vh - 80px);
+    width: 73px;
+    border-radius: 10px 10px 0 0;
+    background: linear-gradient(180deg, #1e1e1e, #2d3436);
+    transition: width 0.3s ease;
+    overflow: hidden;
+    z-index: 1001;
+    box-shadow: -2px 0 15px rgba(0,0,0,0.3);
+    scrollbar-color: #6969697c #232931;
+}
+
+.scholars-sidebar:hover {
+     overflow-y: auto;
+    scrollbar-width: thin;
+    width: 250px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.459);
+}
+
+/* Scrollbar جميل للـ scholars-sidebar */
+.scholars-sidebar::-webkit-scrollbar {
+    width: 8px;
+    background: #232931;
+    border-radius: 8px;
+}
+
+.scholars-sidebar::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #ffffff 40%, #232931 100%);
+    border-radius: 8px;
+}
+
+.scholars-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #393e46;
+}
+
+/* الشريط الجديد للقراء */
+.scholars-bar {
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 1.5rem;
+    background: linear-gradient(90deg, #0f0f0f 60%, #000000 100%);
+    padding: 3rem 1.5rem 2rem 1.5rem;
+    margin: 0 0 2rem 0;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.18);
+    scrollbar-color: #4ecca3 #232931;
+    scrollbar-width: thin;
+    min-height: 250px; /* زيادة أكبر لارتفاع الشريط */
+}
+
+.scholars-bar::-webkit-scrollbar {
+    height: 8px;
+    background: #232931;
+    border-radius: 8px;
+}
+.scholars-bar::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #4ecca3 40%, #232931 100%);
+    border-radius: 8px;
+}
+
+.scholar-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 240px;   /* زيادة عرض العنصر */
+    max-width: 270px;
+    min-height: 200px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 12px;
+    padding: 1.7rem 1.2rem 1.3rem 1.2rem;
+    text-align: center;
+    transition: box-shadow 0.3s, background 0.3s, transform 0.2s;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    margin-bottom: 0.5rem;
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid transparent;
+    font-size: 1.22rem;
+}
+
+.scholar-profile:hover {
+    background: linear-gradient(135deg, #14352a 10%, #232931 100%);
+    box-shadow: 0 6px 24px rgba(78, 204, 163, 0.15);
+    border: 1px solid #4ecca3;
+    transform: translateY(-6px) scale(1.05);
+}
+
+.scholar-image {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 2px solid #fff;
+    min-width: 85px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.scholar-profile:hover .scholar-image {
+    transform: scale(1.12) rotate(-3deg);
+    border-color: #4ecca3;
+}
+
+.scholar-name {
+    white-space: nowrap;
+    font-size: 0.9rem;
+    color: #e0e0e0;
+    margin-top: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.6;
+}
+
+.main-content {
+    margin-top: 80px;
+    padding: 2rem;
+}
+
+.prayer-info {
+    background: linear-gradient(135deg, #1e1e1e, #2d3436);
+    padding: 2rem;
+    border-radius: 15px;
+    margin: 1rem 0;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.prayer-info h2 {
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.next-prayer {
+    background: rgba(255,255,255,0.1);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-top: 1rem;
+    color: #ffffff;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.next-prayer-text {
+    color: #e0e0e0;
+}
+
+.next-prayer-name {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.countdown {
+    color: #7b1fa2;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+/* أيقونة الهامبرجر */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1101;
+}
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 4px;
+    margin: 4px 0;
+    background: #fff;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+
+/* إخفاء القائمة وإظهار الأيقونة في الشاشات الصغيرة */
+@media (max-width: 600px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 250px;
+        background: linear-gradient(135deg, #1e1e1e, #2d3436);
+        flex-direction: column;
+        gap: 0;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+        z-index: 1100;
+        padding: 1.2rem 10px;
+        border-radius: 0 0 18px 18px;
+        animation: fadeInMenu 0.3s;
+    }
+    .nav-links.show {
+        display: flex;
+    }
+    .menu-toggle {
+        display: flex;
+    }
+}
+
+
+.ramadan-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.ramadan-header {
+    background: linear-gradient(135deg, #1e1e1e, #2d3436);
+    padding: 2rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.ramadan-header h1 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.ramadan-header p {
+    color: #e0e0e0;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.ramadan-section {
+    background: linear-gradient(135deg, #1e1e1e, #2d3436);
+    padding: 2rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.ramadan-section h2 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid rgba(255,255,255,0.1);
+    padding-bottom: 0.5rem;
+}
+
+.ramadan-section p {
+    color: #e0e0e0;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.ramadan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.ramadan-card {
+    background: rgba(255,255,255,0.05);
+    padding: 1.5rem;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.ramadan-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.08);
+}
+
+.ramadan-card h3 {
+    color: #ffffff;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.ramadan-card p {
+    color: #e0e0e0;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.countdown-container {
+    background: linear-gradient(135deg, #4a148c, #7b1fa2);
+    padding: 2rem;
+    border-radius: 15px;
+    margin-top: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.countdown-container h2 {
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.countdown-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.countdown-item {
+    background: rgba(255,255,255,0.1);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.countdown-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.countdown-label {
+    color: #e0e0e0;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .countdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .ramadan-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.ramadan-date-info {
+    margin-top: 2rem;
+    text-align: center;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.hijri-date, .gregorian-date {
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    display: inline-block;
+    min-width: 200px;
+}
+
+.hijri-date {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.gregorian-date {
+    color: #2196F3;
+}
+
+@media (max-width: 768px) {
+    .hijri-date, .gregorian-date {
+        font-size: 1.1rem;
+        min-width: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hijri-date, .gregorian-date {
+        font-size: 1rem;
+        min-width: 150px;
+    }
+} 

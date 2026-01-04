@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+body {
+    margin: 0;
+    padding: 0;
+    background: #1a1a1a;
+    color: #ffffff;
+
+}
+
+.header {
+    width: 90%;
+    margin: auto;
+    padding: 0 20px;
+    height: 80px;
+    background: #1a1a1aa4;
+    backdrop-filter: blur(5px);
+    position: fixed;
+    top: 10px;
+    right: 0;
+    left: 0;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+    z-index: 1000;
+    font-family: "Cairo", sans-serif;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    padding: 5px 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    border-bottom: transparent 1px solid;
+}
+
+.nav-links a:hover {
+    background: transparent;
+    border-bottom: #4CAF50 1px solid;
+    color: #4ecca3;
+}
+.main-content {
+    
+    margin-top: 100px;
+}
+.header .home {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #4ecca3;
+    box-shadow: #4CAF50 0 0 10px;
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+.header .home:hover{
+    box-shadow: #4CAF50 0 0 20px;
+}
+.header .home a {
+    width: 100%;
+    text-decoration: none;
+    color: #4ecca3;
+    font-size: 1.6em;     /* لما تكبر الخط، الـdiv هيكبر معاه */
+    text-align: center;
+}
+.azkar-container {
+    width: 100%;
+    margin: 0;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.azkar-section {
+    background: linear-gradient(135deg, #1e1e1e, #2d3436);
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    scroll-margin-top: 100px;
+    width: 95%;
+    margin: 0 auto 2rem;
+}
+
+.azkar-section h2 {
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid rgba(255,255,255,0.1);
+    padding-bottom: 0.5rem;
+    text-align: center;
+}
+
+.azkar-item {
+    background: rgba(255,255,255,0.05);
+    padding: 1.2rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: #000000 0 0 15px 1px;
+}
+
+.azkar-item:hover {
+    background: rgba(255,255,255,0.08);
+   
+}
+
+.azkar-text {
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: 900;
+    line-height: 2;
+    flex: 1;
+    text-align: right;
+}
+
+.azkar-count {
+    color: #e0e0e0;
+    font-size: 0.9rem;
+    background: rgba(255,255,255,0.1);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.counter-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    
+}
+
+.counter-button {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    color: #ffffff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.counter-button:hover {
+    background: rgba(255,255,255,0.2);
+    transform: scale(1.1);
+}
+
+.counter-button:active {
+    transform: scale(0.95);
+}
+
+.counter-button:disabled {
+    background: rgba(255,255,255,0.05);
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.counter-display {
+    color: #ffffff;
+    font-size: 1.2rem;
+    min-width: 40px;
+    text-align: center;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background: rgba(255,255,255,0.1);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+.azkar-quick-nav {
+    position: fixed;
+    right: -11rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1.5rem;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: .5s ease;
+    width: 200px;
+    opacity: 0.5;
+}
+.azkar-quick-nav:hover {
+    right: 0.5rem;
+    top: 50%;
+    opacity: 1;
+}
+
+.quick-nav-btn {
+    padding: 1rem 1.5rem;
+    background: linear-gradient(135deg, #4a148c, #7b1fa2);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    text-align: center;
+    width: 70%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 2px solid transparent;
+}
+
+.quick-nav-btn:hover {
+    transform: translateX(-5px);
+    background: transparent;
+    border: 2px solid #7b1fa2;
+    box-shadow: 0 0 15px rgba(123, 31, 162, 0.5),
+                0 0 30px rgba(123, 31, 162, 0.3);
+    color: #7b1fa2;
+}
+
+
+
+@media (max-width: 768px) {
+    body{
+        overflow-x: hidden;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+        width: 100%;
+    }
+
+    .back-to-home {
+        position: absolute;
+        top: 100%;
+        right: 1rem;
+        margin-top: 0.5rem;
+        background: rgba(255,255,255,0.1);
+        width: 40px;
+        height: 40px;
+    }
+
+    .azkar-container {
+        padding: 0.8rem;
+        width: 98%;
+    }
+    
+    .azkar-section {
+        width: 95%;
+        padding: 1rem;
+    }
+    
+    .azkar-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.8rem;
+    }
+    
+    .azkar-count {
+        align-self: flex-start;
+    }
+    
+    .azkar-quick-nav {
+        width: 150px;
+    }
+}
+
+@media (max-width: 576px) {
+
+   .nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    border-bottom: transparent 1px solid;
+}
+    .azkar-container {
+        padding: 0.5rem;
+    }
+    
+    .azkar-section {
+        width: 95%;
+        padding: 0.8rem;
+        margin-bottom: 1rem;
+    }
+    
+    .azkar-section h2 {
+        font-size: 1.4rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .azkar-item {
+        padding: 0.8rem;
+        margin-bottom: 0.8rem;
+    }
+    .azkar-count {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        width: 80%;
+        left: 20px;
+        font-size: 16px;
+    }
+    .header .home {
+        display: none;
+    }
+   .nav-links a{
+        font-size: 0.8em;
+   }
+    .azkar-container {
+        padding: 0.3rem;
+        width: 98%;
+    }
+    
+    .azkar-section {
+        width: 98%;
+        padding: 0.7rem;
+    }
+    
+    .azkar-section h2 {
+        font-size: 1.3rem;
+        margin-bottom: 0.7rem;
+    }
+    
+    .azkar-item {
+        padding: 0.8rem;
+    }
+    .azkar-count {
+        font-size: 0.8rem;
+    }
+    
+    .back-button {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .azkar-container {
+        padding: 0.2rem;
+        width: 100%;
+    }
+    
+    .azkar-section {
+        width: 98%;
+        padding: 0.6rem;
+        margin-bottom: 0.6rem;
+    }
+    
+    .azkar-section h2 {
+        font-size: 1.2rem;
+        margin-bottom: 0.6rem;
+    }
+    
+    .azkar-item {
+        padding: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .azkar-text {
+        font-size: 2rem;
+        font-weight: 900;
+        line-height: 2;
+    }
+    
+    .azkar-count {
+        font-size: 0.75rem;
+    }
+    
+    .back-button {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+}
+
+/* تحسين التمرير السلس */
+html {
+    scroll-behavior: smooth;
+}
+
+/* إضافة مسافة للأقسام لتجنب التداخل مع الهيدر الثابت */
+.azkar-section {
+    scroll-margin-top: 100px;
+}
+
+/* تحسينات للشاشات الكبيرة جداً */

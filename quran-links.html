@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>القراء</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="scholars/scholar.css">
+    <link rel="icon" href="imges/quran.ico">
+    <link rel="stylesheet" href="css/index.css">
+    <style>
+        body { background: #181818; color: #fff; }
+        .quran-links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1.5rem;
+            margin: 40px auto;
+            max-width: 700px;
+            padding: 0 1rem;
+        }
+        .quran-link-card {
+            background: linear-gradient(135deg, #232526, #414345);
+            border-radius: 18px;
+            box-shadow: 0 2px 12px #0003;
+            text-align: center;
+            padding: 1.2rem 0.5rem 0.7rem 0.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+        }
+        .quran-link-card:hover {
+            transform: translateY(-6px) scale(1.04);
+            box-shadow: 0 8px 24px #0005;
+        }
+        .quran-link-card img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #fff;
+            margin-bottom: 0.7rem;
+        }
+        .quran-link-card .name {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-top: 0.2rem;
+            color: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-links">
+            <a href="azkar.html">أذكار</a>
+            <a href="prayer-times.html">مواعيد الصلاة</a>
+            <a href="ramadan.html">شهر رمضان</a>
+            <a href="eid.html">عيد الأضحى</a>
+        </nav>
+        <a href="index.html" class="back-to-home">
+            <i class="fas fa-arrow-right"></i>
+        </a>
+    </header>
+    <h2 style="text-align:center; margin-top:30px;">اختر القارئ للاستماع</h2>
+    <div class="quran-links-grid">
+        <a href="scholars/abd-albasit/abd-albasit.html" class="quran-link-card">
+            <img src="imges/Abd-Albasit.jpeg" alt="عبدالباسط عبدالصمد">
+            <div class="name">عبدالباسط عبدالصمد</div>
+        </a>
+        <a href="scholars/maher/maher.html" class="quran-link-card">
+            <img src="imges/Maher.jpeg" alt="ماهر المعيقلي">
+            <div class="name">ماهر المعيقلي</div>
+        </a>
+        <a href="scholars/mashare/mashare.html" class="quran-link-card">
+            <img src="imges/Mashare.jpeg" alt="مشاري راشد العفاسي">
+            <div class="name">مشاري راشد العفاسي</div>
+        </a>
+        <a href="scholars/menshawy/menshawy.html" class="quran-link-card">
+            <img src="imges/Menshawy.jpeg" alt="محمد صديق المنشاوي">
+            <div class="name">محمد صديق المنشاوي</div>
+        </a>
+        <a href="scholars/yaser/yaser.html" class="quran-link-card">
+            <img src="imges/Yaser.jpeg" alt="ياسر الدوسري">
+            <div class="name">ياسر الدوسري</div>
+        </a>
+        <a href="scholars/nasser/nasser.html" class="quran-link-card">
+            <img src="imges/nasser.jpg" alt="ناصر القطامي">
+            <div class="name">ناصر القطامي</div>
+        </a>
+        <a href="scholars/ajam/ajam.html" class="quran-link-card">
+            <img src="imges/ajam.jpg" alt="أحمد العجم">
+            <div class="name">أحمد العجم</div>
+        </a>
+        <a href="scholars/ghamdi/ghamdi.html" class="quran-link-card">
+            <img src="imges/ghamdi.jpg" alt="سعد الغامدي">
+            <div class="name">سعد الغامدي</div>
+        </a>
+        <a href="scholars/abbad/abbad.html" class="quran-link-card">
+            <img src="imges/abbad.jpeg" alt="فارس عباد">
+            <div class="name">فارس عباد</div>
+        </a>
+        <a href="scholars/jaleel/jaleel.html" class="quran-link-card">
+            <img src="imges/jaleel.jpg" alt="خالد الجليل">
+            <div class="name">خالد الجليل</div>
+        </a>
+        <a href="scholars/saleh/saleh.html" class="quran-link-card">
+            <img src="imges/saleh.jpeg" alt="حسن صالح">
+            <div class="name">حسن صالح</div>
+        </a>
+        <a href="scholars/baleela/baleela.html" class="quran-link-card">
+            <img src="imges/baleela.jpeg" alt="بندر بليلة">
+            <div class="name">بندر بليلة</div>
+        </a>
+        <a href="scholars/shuraim/shuraim.html" class="quran-link-card">
+            <img src="imges/shuraim.jpeg" alt="سعود الشريم">
+            <div class="name">سعود الشريم</div>
+        </a>
+        <a href="scholars/sudais/sudais.html" class="quran-link-card">
+            <img src="imges/sudais.jpg" alt="عبدالرحمن السديس">
+            <div class="name">عبدالرحمن السديس</div>
+        </a>
+        <a href="scholars/awasi/awasi.html" class="quran-link-card">
+            <img src="imges/awasi.jpeg" alt="عبدالرحمن العوسي">
+            <div class="name">عبدالرحمن العوسي</div>
+        </a>
+        <a href="scholars/ayyub/ayyub.html" class="quran-link-card">
+            <img src="imges/ayyub.jpg" alt="محمد أيوب">
+            <div class="name">محمد أيوب</div>
+        </a>
+        <a href="scholars/jibreel/jibreel.html" class="quran-link-card">
+            <img src="imges/jibreel.jpg" alt="محمد جبريل">
+            <div class="name">محمد جبريل</div>
+        </a>
+        <a href="scholars/faisal/faisal.html" class="quran-link-card">
+            <img src="imges/faisal.jpeg" alt="فيصل الهاجري">
+            <div class="name">فيصل الهاجري</div>
+        </a>
+    </div>
+</body>
+</html> 

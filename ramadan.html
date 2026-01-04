@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شهر رمضان - موقع إسلامي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/ramadan.css">
+    <link rel="icon" href="imges/quran.ico">
+    <style>
+        .ramadan-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .ramadan-header {
+            background: linear-gradient(135deg, #1e1e1e, #2d3436);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .ramadan-header h1 {
+            color: #ffffff;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .ramadan-header p {
+            color: #e0e0e0;
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .ramadan-section {
+            background: linear-gradient(135deg, #1e1e1e, #2d3436);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .ramadan-section h2 {
+            color: #ffffff;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid rgba(255,255,255,0.1);
+            padding-bottom: 0.5rem;
+        }
+
+        .ramadan-section p {
+            color: #e0e0e0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .ramadan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .ramadan-card {
+            background: rgba(255,255,255,0.05);
+            padding: 1.5rem;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .ramadan-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.08);
+        }
+
+        .ramadan-card h3 {
+            color: #ffffff;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .ramadan-card p {
+            color: #e0e0e0;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: rgba(255,255,255,0.1);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a class="icon-head" href="#">رمضان كريم</a>
+        <nav class="nav-links">
+            <a href="azkar.html">أذكار</a>
+            <a href="prayer-times.html">مواعيد الصلاة</a>
+            <a href="eid.html">عيد الأضحى</a>
+        </nav>
+        <button class="menu-toggle" aria-label="فتح القائمة">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="main-content">
+        <div class="ramadan-container">
+            <div class="ramadan-header">
+                <h1>شهر رمضان المبارك</h1>
+            </div>
+            <div class="countdown-container">
+                <h2>العد التنازلي لرمضان</h2>
+                <div class="countdown-grid">
+                    <div class="countdown-item">
+                        <div id="days" class="countdown-number">00</div>
+                        <div class="countdown-label">أيام</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div id="hours" class="countdown-number">00</div>
+                        <div class="countdown-label">ساعات</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div id="minutes" class="countdown-number">00</div>
+                        <div class="countdown-label">دقائق</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div id="seconds" class="countdown-number">00</div>
+                        <div class="countdown-label">ثواني</div>
+                    </div>
+                </div>
+                <div class="ramadan-date-info">
+                    <div class="hijri-date">
+                        <span id="hijri-date">--</span>
+                    </div>
+                    <div class="gregorian-date">
+                        <span id="gregorian-date">--</span>
+                    </div>
+                </div>
+            </div>
+            <div class="ramadan-grid">
+                <div class="ramadan-card">
+                    <h3>فضل شهر رمضان</h3>
+                    <p>شهر رمضان هو شهر القرآن، وفيه ليلة القدر التي هي خير من ألف شهر. قال تعالى: "شهر رمضان الذي أنزل فيه القرآن هدى للناس وبينات من الهدى والفرقان".</p>
+                </div>
+                <div class="ramadan-card">
+                    <h3>أعمال مستحبة</h3>
+                    <p>قيام الليل، قراءة القرآن، الإكثار من الدعاء، الصدقة، إفطار الصائمين، الاعتكاف في العشر الأواخر.</p>
+                </div>
+                <div class="ramadan-card">
+                    <h3>زكاة الفطر</h3>
+                    <p>تجب زكاة الفطر على كل مسلم قادر، وتخرج قبل صلاة العيد، وهي طهرة للصائم من اللغو والرفث.</p>
+                </div>
+            </div>
+
+            <div class="ramadan-section">
+                <h2>أحكام الصيام</h2>
+                <p>يجب الصيام على كل مسلم بالغ عاقل قادر مقيم صحيح، ويحرم على الحائض والنفساء، ويجب قضاء ما فاته من أيام.</p>
+                <p>مبطلات الصيام: الأكل والشرب عمداً، الجماع، القيء عمداً، خروج دم الحيض أو النفاس.</p>
+            </div>
+
+            
+        </div>
+    </main>
+    <script src="js/ramadan.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 

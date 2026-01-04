@@ -1,0 +1,656 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: #181c1f;
+    color: #fff;
+    min-height: 100vh;
+}
+
+.header {
+    width: 95%;
+    margin: auto;
+    padding: 0 20px;
+    height: 80px;
+    background: #1a1a1aa4;
+    backdrop-filter: blur(5px);
+    position: fixed;
+    top: 10px;
+    right: 0;
+    left: 0;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+    z-index: 1000;
+    font-family: "Cairo", sans-serif;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    padding: 5px 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    border-bottom: transparent 1px solid;
+}
+
+.nav-links a:hover {
+    background: transparent;
+    border-bottom: #4CAF50 1px solid;
+    color: #4ecca3;
+}
+
+.back-to-home {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.7rem;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.08);
+    transition: all 0.3s;
+    box-shadow: 0 2px 10px rgba(78,204,163,0.08);
+}
+
+.back-to-home:hover {
+    background: #4ecca3;
+    color: #232931;
+    transform: scale(1.1) rotate(-8deg);
+    box-shadow: 0 4px 18px #4ecca355;
+}
+
+.back-to-home i {
+    transition: transform 0.3s;
+}
+
+.back-to-home:hover i {
+    transform: translateX(-4px) scale(1.1);
+}
+
+.scholars-sidebar {
+    position: fixed;
+    right: 0;
+    top: 80px;
+    height: calc(100vh - 80px);
+    width: 75px;
+    background: linear-gradient(180deg, #1e1e1e, #2d3436);
+    transition: width 0.3s ease;
+    overflow: hidden;
+    z-index: 1001;
+    box-shadow: -2px 0 15px rgba(0,0,0,0.3);
+}
+
+.scholars-sidebar:hover {
+    width: 270px;
+}
+
+.scholar-profile {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    text-decoration: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.scholar-profile:hover {
+    background-color: rgba(255,255,255,0.05);
+    transform: translateX(-5px);
+}
+
+.scholar-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: 10px;
+    border: 1px solid #ffffff;
+    min-width: 50px;
+}
+
+.scholar-name {
+    white-space: nowrap;
+    font-size: 0.9rem;
+    color: #e0e0e0;
+}
+
+.main-content {
+    margin-right: 70px;
+    margin-top: 80px;
+    padding: 2rem;
+    background-color: #1a1a1a;
+}
+
+.prayer-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.prayer-content {
+    flex: 1;
+    text-align: center;
+}
+
+.nav-button {
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    color: #ffffff;
+    font-size: 1.2rem;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.nav-button i {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.nav-button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.nav-button:hover i {
+    transform: scale(1.2);
+}
+
+.nav-button:active {
+    transform: scale(0.95);
+}
+
+.scholar-page {
+    margin-top: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem 3rem 1rem;
+}
+
+.scholar-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2rem;
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    border-radius: 0;
+}
+
+.scholar-header img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #4ecca3;
+    box-shadow: 0 4px 24px rgba(78, 204, 163, 0.15);
+    margin-bottom: 1rem;
+}
+
+.scholar-info {
+    text-align: center;
+}
+
+.scholar-info h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #4ecca3;
+}
+
+.scholar-info p {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: #e0e0e0;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background: rgba(255,255,255,0.1);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+.audio-section {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+    width: 100%;
+    max-width: 900px;
+    justify-content: center;
+}
+
+.surah-list {
+    background: linear-gradient(135deg, #232931, #1e1e1e);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    padding: 1.5rem 1rem;
+    width: 100%;
+    max-width: 350px;
+    max-height: 400px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #4ecca3 #232931;
+}
+
+.surah-list h2 {
+    color: #4ecca3;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.surah-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.surah-list li {
+    padding: 0.6rem 0.8rem;
+    margin-bottom: 0.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.surah-list li:hover, .surah-list li.active {
+    background: #4ecca3;
+    color: #232931;
+}
+
+.audio-player {
+    background: linear-gradient(135deg, #232931, #1e1e1e);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 350px;
+}
+
+.audio-player img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #4ecca3;
+    margin-bottom: 1rem;
+}
+
+#current-surah {
+    margin-bottom: 1rem;
+    color: #4ecca3;
+    font-size: 1.1rem;
+}
+
+audio {
+    width: 100%;
+    outline: none;
+}
+
+/* اجعلهم بنفس الطول والعرض */
+.surah-list,
+.audio-player {
+    width: 100%;
+    max-width: 370px;
+    min-width: 270px;
+    min-height: 400px;
+    max-height: 430px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+/* Scrollbar Styling */
+.surah-list ul::-webkit-scrollbar {
+    width: 8px;
+    background: #232931;
+    border-radius: 8px;
+}
+
+.surah-list ul::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #4ecca3 40%, #232931 100%);
+    border-radius: 8px;
+}
+
+.surah-list ul::-webkit-scrollbar-thumb:hover {
+    background: #393e46;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .scholar-page {
+        padding: 1.5rem;
+    }
+
+    .scholar-header {
+        padding: 1.5rem;
+    }
+
+    .scholar-header img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .scholar-info h1 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .audio-section {
+        flex-direction: column;
+    }
+
+    .surah-list {
+        max-height: 400px;
+    }
+
+    .audio-player {
+        margin-top: 2rem;
+    }
+
+    .scholar-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .scholar-header img {
+        width: 160px;
+        height: 160px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        height: auto;
+        padding: 1rem 0.5rem;
+        gap: 0.5rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .nav-links a {
+        font-size: 1rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .back-to-home {
+        width: 40px;
+        height: 40px;
+        font-size: 1.3rem;
+        margin-top: 0.5rem;
+    }
+
+    .scholar-page {
+        margin-top: 140px;
+        padding: 1rem;
+    }
+
+    .scholar-header {
+        padding: 1rem;
+    }
+
+    .scholar-info h1 {
+        font-size: 1.8rem;
+    }
+
+    .scholar-info p {
+        font-size: 1rem;
+    }
+
+    .surah-list {
+        padding: 1rem;
+    }
+
+    .surah-list li {
+        padding: 0.6rem 0.8rem;
+        font-size: 0.95rem;
+    }
+
+    .audio-player {
+        padding: 1rem;
+    }
+
+    .audio-player img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 0.3rem 0.1rem;
+    }
+    .nav-links {
+        gap: 0.1rem;
+    }
+    .nav-links a {
+        font-size: 0.75rem;
+        padding: 0.1rem 0.2rem;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .back-to-home {
+        width: 35px;
+        height: 35px;
+        font-size: 1.2rem;
+    }
+
+    .scholar-page {
+        margin-top: 140px;
+    }
+
+    .scholar-header img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .scholar-info h1 {
+        font-size: 1.6rem;
+    }
+
+    .scholar-info p {
+        font-size: 0.95rem;
+    }
+
+    .surah-list h2 {
+        font-size: 1.2rem;
+    }
+
+    .surah-list li {
+        font-size: 0.9rem;
+    }
+
+    .audio-player img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .current-surah-title {
+        font-size: 1.1rem;
+    }
+}
+
+/* تحسينات إضافية للشاشات الصغيرة جداً */
+@media (max-width: 360px) {
+    .header {
+        padding: 0.6rem;
+    }
+
+    .back-to-home {
+        width: 30px;
+        height: 30px;
+        font-size: 1rem;
+    }
+
+    .nav-links a {
+        font-size: 0.8rem;
+        padding: 0.25rem 0.5rem;
+    }
+
+    .scholar-header img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .scholar-info h1 {
+        font-size: 1.4rem;
+    }
+
+    .scholar-info p {
+        font-size: 0.9rem;
+    }
+
+    .surah-list li {
+        font-size: 0.85rem;
+        padding: 0.5rem 0.6rem;
+    }
+}
+
+/* تحسينات للشاشات الكبيرة */
+@media (min-width: 1400px) {
+    .scholar-page {
+        max-width: 1400px;
+    }
+
+    .scholar-header {
+        padding: 3rem;
+    }
+
+    .scholar-header img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .scholar-info h1 {
+        font-size: 3rem;
+    }
+
+    .scholar-info p {
+        font-size: 1.2rem;
+    }
+
+    .surah-list {
+        max-height: 600px;
+    }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .audio-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+    }
+}
+@media (max-width: 600px) {
+    .scholar-page {
+        padding: 1rem 0.2rem 2rem 0.2rem;
+    }
+    .audio-section {
+        gap: 1.2rem;
+    }
+    .surah-list, .audio-player {
+        max-width: 100%;
+        padding: 1rem 0.5rem;
+    }
+}
+/* زر القائمة - افتراضي مخفي */
+.menu-toggle {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #fff;
+}
+
+/* موبايل أقل من 500px */
+@media (max-width: 500px) {
+    .header {
+        flex-direction:row;
+        padding: 10px 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 90px;
+        right: 0;
+        width: 100%;
+        background: rgba(26, 26, 26, 0.95);
+        backdrop-filter: blur(8px);
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        border-radius: 20px;
+        transform: scaleY(0);
+        transform-origin: top;
+        transition: transform 0.35s ease;
+        z-index: 999;
+    }
+
+    .nav-links.active {
+        transform: scaleY(1);
+    }
+
+    .nav-links a {
+        font-size: 1.2rem;
+    }
+}
